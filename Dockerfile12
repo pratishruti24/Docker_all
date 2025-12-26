@@ -1,0 +1,10 @@
+FROM nginx:1.29.4-alpine
+COPY src/html /usr/share/nginx/html
+# a simple image 
+#CMD ["nginx", "-g", "deamon off;"]
+# so to build it we need to run the command "docker build ." but this image is having no tag.
+# to build with our own tag "docker build -t <nem of the our image>myimage ."
+# my image is created now but i need to carete the container now.
+# command -- docker run -d -p 80:80 <iamge id>
+# remove container "docker rm dockerid"
+# remove iamge "docker rmi <docker image>"
